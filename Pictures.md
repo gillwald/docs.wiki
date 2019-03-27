@@ -1,3 +1,39 @@
-Here are some pictures of Gen one and Gen Two
+This page has pictures of the Gen One and Gen Two Neato LIDAR
 
+
+***
+Gen One
+***
+Top View:
 [[images/Gen One/20190320_183745.jpg]]
+
+Side View 1:
+[[images/Gen One/20190320_183438.jpg]]
+
+Side View 2:
+[[images/Gen One/20190320_183455.jpg]]
+
+Side View 3:
+[[images/Gen One/20190320_183521.jpg]]
+
+Side View 4:
+[[images/Gen One/20190320_183638.jpg]]
+
+Bottom View: 
+[[images/Gen One/20190320_183804.jpg]]
+
+Closeup of connectors:
+[[images/Gen One/20190320_184107.jpg]]
+
+Closeup of board (still attached):
+[[images/Gen One/20190320_183848.jpg]]
+
+Closeup of the bottom (board removed):
+[[images/Gen One/20190320_184355.jpg]]
+
+Board flipped over:
+[[images/Gen One/20190320_184412.jpg]]
+
+Closeup of board: 
+[[images/Gen One/20190323_200659.jpg]]
+
