@@ -1,9 +1,9 @@
 This page has pictures of the Gen One and Gen Two Neato LIDAR
 
+***
+# Gen One
+***
 
-***
-Gen One
-***
 Top View:
 [[images/Gen One/20190320_183745.jpg]]
 
@@ -37,3 +37,35 @@ Board flipped over:
 Closeup of board: 
 [[images/Gen One/20190323_200659.jpg]]
 
+***
+# Gen Two
+***
+Top View:
+[[images/Gen Two/20190318_194637.jpg]]
+
+Side View 1:
+[[images/Gen Two/20190318_194309.jpg]]
+
+Side View 2:
+[[images/Gen Two/20190318_194322.jpg]]
+
+Side View 3:
+[[images/Gen Two/Front_View.jpg]]
+
+Side View 4:
+[[images/Gen Two/Side_View_1.jpg]]
+
+Bottom View:
+[[images/Gen Two/20190318_194435.jpg]]
+
+Bottom View (closeup):
+[[images/Gen Two/20190318_194508.jpg]]
+
+Bottom View (closeup without board):
+[[images/Gen Two/20190318_195015.jpg]]
+
+Board Flipped Over: 
+[[images/Gen Two/20190318_194915.jpg]]
+
+Board Flipped Over (closeup):
+[[images/Gen Two/20190318_201109.jpg]]
