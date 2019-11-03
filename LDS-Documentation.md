@@ -43,6 +43,11 @@ Closeup of board:
 ***
 # Gen Two
 ***
+There are a few revisions of PCBs. Rev 5 and 7 seem to be what is found in the wild, e.g. shown in a
+[forum thread here](http://www.robotreviews.com/chat/viewtopic.php?f=20&t=22156#p153970).
+
+Rev 3 PCB (Red):
+
 Top View:
 [[images/Gen Two/20190318_194637.jpg]]
 
@@ -72,3 +77,7 @@ Board Flipped Over:
 
 Board Flipped Over (closeup):
 [[images/Gen Two/20190318_201109.jpg]]
+
+Rev 5 PCB (Black rectangular):
+
+TODO
