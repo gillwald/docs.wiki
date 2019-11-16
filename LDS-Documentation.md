@@ -4,8 +4,9 @@ This page has pictures of the Gen One and Gen Two Neato LIDAR
 # Gen One
 ***
 
-Logic Requirements: 3v3, ~0.16 A  
+Logic Requirements: 5V
 Motor draw at 3v3 ~0.5 A
+Both TX and RX need to be connected for data to come from the LDS
 
 Top View:
 [[images/Gen One/20190320_183745.jpg]]
